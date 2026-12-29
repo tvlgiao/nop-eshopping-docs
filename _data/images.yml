@@ -34,7 +34,7 @@ s-cart: { w: 1440, h: 900 }
 s-category: { w: 1440, h: 900 }
 s-checkout: { w: 1440, h: 900 }
 s-compare: { w: 1440, h: 900 }
-s-fbt: { w: 964, h: 840 }
+s-fbt: { w: 964, h: 838 }
 s-footer: { w: 1440, h: 564 }
 s-hidden-price: { w: 1440, h: 900 }
 s-home-arabic: { w: 1440, h: 900 }
@@ -53,7 +53,7 @@ s-recent-sales: { w: 1440, h: 900 }
 s-search: { w: 1440, h: 900 }
 s-section-blog: { w: 1136, h: 514 }
 s-section-brands: { w: 1136, h: 220 }
-s-section-categories: { w: 1136, h: 275 }
+s-section-categories: { w: 1136, h: 328 }
 s-section-category-products: { w: 1136, h: 1664 }
 s-section-cta: { w: 1136, h: 170 }
 s-section-hero: { w: 1136, h: 505 }
