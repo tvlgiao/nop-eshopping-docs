@@ -1,0 +1,10 @@
+{%- comment -%} Every page of the menu with its lead sentence, by group; without the overview itself. {%- endcomment -%}
+{%- for group in site.data.nav %}
+<h2>{{ group.title }}</h2>
+<ul class="page-list">
+{%- for item in group.items %}{% unless item.url == '/' %}
+  {%- assign target = site.pages | where: 'url', item.url | first %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a> <span>{{ target.lead }}</span></li>
+{%- endunless %}{% endfor %}
+</ul>
+{%- endfor %}

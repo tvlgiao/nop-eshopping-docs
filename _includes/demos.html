@@ -1,0 +1,10 @@
+{%- comment -%} The demo stores of _data/demos.yml as cards. {%- endcomment -%}
+<ul class="demos">
+{%- for demo in site.data.demos %}
+  <li>
+    {% include figure.html src=demo.image alt=demo.alt %}
+    <h2><a href="{{ demo.url }}">{{ demo.name }}</a></h2>
+    <p>{{ demo.trade }}. Preset: {{ demo.preset }}</p>
+  </li>
+{%- endfor %}
+</ul>

@@ -1,0 +1,40 @@
+# The menu, on every page. Every page stands here once.
+- title: Start here
+  items:
+    - { title: Overview, url: / }
+    - { title: Live demos, url: /live-demos/ }
+    - { title: Getting started, url: /getting-started/ }
+    - { title: Update, url: /update/ }
+    - { title: Uninstall, url: /uninstall/ }
+- title: Design
+  items:
+    - { title: Look and presets, url: /look-and-presets/ }
+    - { title: Dark mode, url: /dark-mode/ }
+    - { title: Header and menus, url: /header-and-menus/ }
+    - { title: Search, url: /search/ }
+    - { title: Sidebar and footer, url: /sidebar-and-footer/ }
+- title: Home page
+  items:
+    - { title: Home page builder, url: /home-page/ }
+    - { title: Home page sections, url: /home-sections/ }
+- title: Selling
+  items:
+    - { title: Catalogue pages, url: /catalogue/ }
+    - { title: Bulk order, url: /bulk-order/ }
+    - { title: Product page, url: /product-page/ }
+    - { title: Cart and checkout, url: /cart-and-checkout/ }
+    - { title: Selling to businesses, url: /b2b/ }
+    - { title: Account and content, url: /account-and-content/ }
+    - { title: Popups and messages, url: /engagement/ }
+- title: Reference
+  items:
+    - { title: Privacy, url: /privacy/ }
+    - { title: Several stores, url: /multi-store/ }
+    - { title: "Languages, right to left", url: /languages/ }
+    - { title: Speed, url: /performance/ }
+    - { title: For developers, url: /developers/ }
+    - { title: Release notes, url: /release-notes/ }
+- title: Help
+  items:
+    - { title: FAQ, url: /faq/ }
+    - { title: Support, url: /support/ }

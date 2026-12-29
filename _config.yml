@@ -1,0 +1,26 @@
+# The documentation of eShopping: a Jekyll site, built by GitHub Pages without plugins.
+title: eShopping documentation
+description: Guides for eShopping, the nopCommerce theme by PapaThemes for business and retail stores.
+url: "https://nop-eshopping.papathemes.com"
+baseurl: ""
+lang: en-GB
+
+theme_name: eShopping
+theme_version: 1.0.0
+theme_author: PapaThemes
+platform: nopCommerce 5.00
+contact_url: https://papathemes.com/contact-us/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md
+  - scripts/

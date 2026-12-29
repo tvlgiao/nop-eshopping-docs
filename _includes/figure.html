@@ -1,0 +1,25 @@
+{%- comment -%}
+  A picture with its caption.
+  {% include figure.html src="a-look" alt="What the picture shows" caption="May hold **bold** words and links." %}
+  src: a name in _data/shots.yml = a JPEG in assets/images, without folder and ending. "a-" admin, "s-" shop, "m-" phone.
+  eager=true: for the first picture of a page, when it stands near the top.
+  Size: _data/images.yml (scripts/image-sizes.mjs). A picture without an entry there is not made yet: an empty box with its name.
+{%- endcomment -%}
+{%- assign picture = site.data.images[include.src] -%}
+{%- assign kind = include.src | slice: 0, 2 -%}
+{%- assign file = '/assets/images/' | append: include.src | append: '.jpg' | relative_url -%}
+<figure class="shot{% if kind == 'm-' %} shot--phone{% endif %}">
+{%- if picture -%}
+  <a href="{{ file }}"><img src="{{ file }}" alt="{{ include.alt | escape }}" width="{{ picture.w }}" height="{{ picture.h }}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async"></a>
+{%- else -%}
+  {%- assign shots = site.data.shots.shots | default: site.data.shots -%}
+  {%- assign listed = 'unknown' -%}
+  {%- if site.data.shots -%}
+    {%- assign listed = 'no' -%}
+    {%- assign named = shots | where: 'name', include.src -%}
+    {%- if shots contains include.src or named.size > 0 %}{% assign listed = 'yes' %}{% endif -%}
+  {%- endif -%}
+  <div class="shot__empty" role="img" aria-label="{{ include.alt | escape }}" data-shot="{{ include.src | escape }}" data-listed="{{ listed }}">{{ include.src | escape }}</div>
+{%- endif -%}
+{%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif -%}
+</figure>

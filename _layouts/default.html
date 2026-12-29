@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.lead | default: site.description | strip_html | escape }}">
+  {%- unless page.url == '/404.html' %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {%- endunless %}
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand__name">{{ site.theme_name }}</span> <span class="brand__sub">Documentation</span></a>
+      <nav class="header-links" aria-label="Quick links">
+        <a href="{{ '/live-demos/' | relative_url }}"{% if page.url == '/live-demos/' %} aria-current="page"{% endif %}>Live demos</a>
+        <a href="{{ '/support/' | relative_url }}"{% if page.url == '/support/' %} aria-current="page"{% endif %}>Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <details class="menu" id="menu" open>
+      <summary>All pages</summary>
+      <nav class="sidebar" aria-label="Documentation">
+        {%- for group in site.data.nav %}
+        <p class="sidebar__heading" id="menu-{{ forloop.index }}">{{ group.title }}</p>
+        <ul aria-labelledby="menu-{{ forloop.index }}">
+          {%- for item in group.items %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endfor %}
+      </nav>
+    </details>
+    <script>
+      // On wide screens the menu scrolls by itself: bring the current page into its view, without moving the page.
+      (function (menu) {
+        var current = menu.querySelector('[aria-current]');
+        if (current && current.offsetTop > menu.clientHeight - 80) menu.scrollTop = current.offsetTop - menu.clientHeight / 2;
+      })(document.getElementById('menu'));
+      // Closed at first on narrow screens; without this script it is open and can still be closed.
+      if (matchMedia('(max-width: 59.99em)').matches) document.getElementById('menu').open = false;
+      // Opened again when the window grows: the button that would open it is hidden there.
+      matchMedia('(min-width: 60em)').addEventListener('change', function (e) { document.getElementById('menu').open = e.matches; });
+    </script>
+
+    <main id="main" class="content" tabindex="-1">
+      <h1>{{ page.title }}</h1>
+      {%- if page.lead %}
+      <p class="lead">{{ page.lead }}</p>
+      {%- endif %}
+      {{ content }}
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>{{ site.theme_name }} {{ site.theme_version }} for {{ site.platform }}, by {{ site.theme_author }}.</p>
+    <p><a href="{{ '/release-notes/' | relative_url }}">Release notes</a> · <a href="{{ '/support/' | relative_url }}">Support</a> · <a href="{{ site.contact_url }}">Contact {{ site.theme_author }}</a></p>
+  </footer>
+</body>
+</html>
