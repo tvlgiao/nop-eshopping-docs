@@ -6,6 +6,8 @@ lead: Where to write, and what to send so that we can help.
 
 When something in your shop does not look or work as shoppers expect, first look for the answer here. If you do not find it, write to us.
 
+> eShopping Lite, the free version, comes without personal support. Its guide is the page [eShopping Lite](/lite/).
+
 ## Before you write
 
 - Look at the [frequently asked questions](/faq/).

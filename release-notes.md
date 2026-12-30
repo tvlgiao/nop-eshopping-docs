@@ -92,3 +92,23 @@ Each name below leads to its guide.
 - The filters by rating and by stock do not show when another plugin replaces the product search of nopCommerce.
 - The forum editor has English names on its buttons in every language.
 - Database: tested with Microsoft SQL Server 2022, MySQL 8.0 and PostgreSQL. On MySQL, nopCommerce cannot save emoji in names and settings.
+
+## eShopping Lite 1.0.0
+
+Requires nopCommerce 5.00.x. The first version of the free theme eShopping Lite and its plugin eShopping Lite theme core, in one ZIP.
+Its guide is [eShopping Lite](/lite/). It has its own names, so it can stand beside the full version.
+
+- Look: the four presets Industrial, AutoParts, Electronics and Packaging, in light colours. Colours, fonts and logo
+  can be changed.
+- Header: top bar, announcement bar, menu with dropdowns and mega menus, menu for phones.
+- Search in one category, with nopCommerce's own suggestions.
+- Lists: filters by price, brand and specification, in a panel on phones and tablets, and the filters in use above the
+  products.
+- Product page: gallery, tabs, shipping cards, share menu, and nopCommerce's table of prices by quantity.
+- Prices can be hidden from guests or from customer roles you choose.
+- Home page: hero carousel, trust strip, category tiles, product slider and newsletter. A new home page has seven
+  sections.
+- Texts in English.
+- Tested with PostgreSQL only.
+- The full version copies your settings, your home page and the texts you changed when you install it beside eShopping Lite.
+  See [Move to the full version](/lite/#move-to-the-full-version).

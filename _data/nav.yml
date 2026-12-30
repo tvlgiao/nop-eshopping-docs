@@ -6,6 +6,7 @@
     - { title: Getting started, url: /getting-started/ }
     - { title: Update, url: /update/ }
     - { title: Uninstall, url: /uninstall/ }
+    - { title: eShopping Lite, url: /lite/ }
 - title: Design
   items:
     - { title: Look and presets, url: /look-and-presets/ }
